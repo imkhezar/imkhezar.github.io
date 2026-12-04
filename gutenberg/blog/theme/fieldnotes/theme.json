@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "720px",
+      "wideSize": "1120px"
+    },
+    "color": {
+      "palette": [
+        {
+          "slug": "paper",
+          "name": "Paper",
+          "color": "#f6f3eb"
+        },
+        {
+          "slug": "ink",
+          "name": "Ink",
+          "color": "#203a33"
+        },
+        {
+          "slug": "accent",
+          "name": "Accent",
+          "color": "#3b6659"
+        }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "slug": "system",
+          "name": "System",
+          "fontFamily": "system-ui, sans-serif"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#f6f3eb",
+      "text": "#203a33"
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|system",
+      "lineHeight": "1.65"
+    },
+    "spacing": {
+      "padding": {
+        "left": "24px",
+        "right": "24px"
+      }
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "#295c4d"
+        }
+      }
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ]
+}

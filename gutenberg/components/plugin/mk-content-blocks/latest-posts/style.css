@@ -1,0 +1,1 @@
+.mk-post-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1rem}.mk-post-grid__card{padding:1rem;border:1px solid currentColor;border-radius:8px}.mk-post-grid__card h3{margin-top:0}.mk-post-grid__card a:focus-visible{outline:2px solid currentColor;outline-offset:4px}

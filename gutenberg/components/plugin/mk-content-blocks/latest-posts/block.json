@@ -1,0 +1,19 @@
+{
+  "apiVersion": 3,
+  "name": "mkhezar/latest-posts",
+  "title": "MK Latest Posts",
+  "category": "widgets",
+  "icon": "grid-view",
+  "attributes": {
+    "count": {
+      "type": "number",
+      "default": 3
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "render": "file:./render.php",
+  "supports": {
+    "html": false
+  }
+}

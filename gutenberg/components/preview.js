@@ -1,0 +1,1 @@
+const c=document.getElementById('count');const cards=Array.from(document.querySelectorAll('#posts article'));function update(){cards.forEach((a,i)=>a.hidden=i>=Number(c.value));}c.addEventListener('change',update);update();
