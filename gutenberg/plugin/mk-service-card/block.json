@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "mkhezar/service-card",
+  "version": "1.0.0",
+  "title": "MK Service Card",
+  "category": "design",
+  "icon": "layout",
+  "description": "A configurable service card with an optional action link.",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": "WordPress maintenance"
+    },
+    "description": {
+      "type": "string",
+      "default": "Keep your website fast, reliable and up to date."
+    },
+    "label": {
+      "type": "string",
+      "default": "Learn more"
+    },
+    "url": {
+      "type": "string",
+      "default": ""
+    },
+    "variant": {
+      "type": "string",
+      "enum": [
+        "light",
+        "dark"
+      ],
+      "default": "light"
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "render": "file:./render.php"
+}
